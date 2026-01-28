@@ -1,0 +1,36 @@
+body{
+background-color: aliceblue;
+color: black;
+text-align: center;
+
+}
+
+/*Abade Bot*/
+
+.Aba{
+position: fixed;
+bottom: 100px;
+width: 100%;
+}
+
+.img{
+width: 10px;
+height: 1px;
+}
+
+.tela{
+
+width: 250px;
+height: 700px;
+}
+
+
+
+.tebella{
+
+border-collapse: collapse;
+width: 70%;
+background: #020617;
+border-radius: 10px;
+overflow: hidden;
+}
